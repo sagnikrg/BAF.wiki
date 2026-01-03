@@ -23,16 +23,34 @@ There is obviously a possibility of eventually coming up with a .template and fi
 
 ## Some Works in Progress:
 
-**Julia Automation:* Coming up with a full proof way to make data reproducible and more importantly having the source code, and enough resources on specifying the enviroment has been a long standing pain, and tbh there is still no full-proof, system indpendent way of doing this, that I manage to come up with...
+**Julia Automation:** Coming up with a full proof way to make data reproducible and more importantly having the source code, and enough resources on specifying the enviroment has been a long standing pain, and tbh there is still no full-proof, system indpendent way of doing this, that I manage to come up with...
 
 Seems like for the sake of time the following approach to the same is a decent idea.
 
 1. For simple codes, that uses only very standard modules (the details of which can be stored with Pkg), and only a few functions, the best way to do this is actually having everything in one big code file, and have that up as an attribute in the HDF5 file. (for eg codes in repos aderson-metastability, half-chain-ee, even maybe info-lattice-fisher-information)
 
 2. For more complicated codes with complicated dependancies on homebrew functions (mbl-dtc, polfed), I am still not sure whats the best way to go,
-    2.1. Option 1 is to have the codes up as a package, and then basically one can do option 1.
-    2.2. There seems to be another way to do the same but locally using .toml files for julia.
+
+- 2.1. Option 1 is to have the codes up as a package, and then basically one can do option 1.
+- 2.2. There seems to be another way to do the same but locally using .toml files for julia.
 
 With time I am gonna try all of these, in this order, and correspondingly update the wiki. I am going to add badges to quickly identify what status it is in! 
 
 For the sake of time, starting with stuff that can be done with option 1. More soon!
+
+
+
+**Folder-ing:**
+
+Within the BAF we already moved to having dedicated folders for different simulations, to minimise accidental interefering. This is implemented for the newer repos, but the older repos has to be upgraded to the standard; maybe I am gonna maintain this with repo-wise list of status.
+
+- anderson-metastability
+- info-lattice-fisher-info
+- mbl_dtc
+- polfed
+
+
+
+## Other Updates
+
+-   Eventually I am gonna get rid of all the gitlab wikis, if a complete automation is not possible.. 
