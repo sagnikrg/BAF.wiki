@@ -46,7 +46,7 @@ For the sake of time, starting with stuff that can be done with option 1. More s
 
 Within the BAF we already moved to having dedicated folders for different simulations, to minimise accidental interefering. This is implemented for the newer repos, but the older repos has to be upgraded to the standard; maybe I am gonna maintain this with repo-wise list of status.
 
-- anderson-metastability https://img.shields.io/badge/refoldering-implemented-brightreen
+- anderson-metastability https://img.shields.io/badge/refoldering-implemented-brightgreen
 - info-lattice-fisher-info
 - mbl_dtc
 - polfed
