@@ -23,7 +23,9 @@ There is obviously a possibility of eventually coming up with a .template and fi
 
 ## Some Works in Progress:
 
-**Julia Automation:** Coming up with a full proof way to make data reproducible and more importantly having the source code, and enough resources on specifying the enviroment has been a long standing pain, and tbh there is still no full-proof, system indpendent way of doing this, that I manage to come up with...
+**Julia Automation:** 
+
+Coming up with a full proof way to make data reproducible and more importantly having the source code, and enough resources on specifying the enviroment has been a long standing pain, and tbh there is still no full-proof, system indpendent way of doing this, that I manage to come up with...
 
 Seems like for the sake of time the following approach to the same is a decent idea.
 
@@ -50,6 +52,15 @@ Within the BAF we already moved to having dedicated folders for different simula
 - polfed
 
 
+**.template/wiki:**
+
+uuuu, I forgot, eventually since this is the first wiki to be standardised, ultimately I am also gonna use a scraped version of this to come up with the .template for wikis! 
+
+
+Some wishlists:
+- status badges (ofc)
+- a cool sidebar? (not sure what yet)
+- more functional footer? ()
 
 ## Other Updates
 
