@@ -20,7 +20,9 @@ I actually have some SLURM scripts from the age of romance with _Brahmos!_ (http
 
 
 
-In any case, since these are pretty industry standard, and I have a hard time to locate old scripts, seems like its a good idea to gather all the required and some of the highly optimised crazy DLC scripts for both this languages in one place. We are gonna start with HTCondor first, as BAF uses it, we will get to the SLURM scripts probably when I start using Marvin for the high-chain polfed codes or if Luis gets me aachen access for the anderson_metastability codes..
+In any case, since these are pretty industry standard, and I have a hard time to locate old scripts, seems like its a good idea to gather all the required and some of the highly optimised crazy DLC scripts for both this languages in one place. 
+
+We are gonna start with HTCondor first, as BAF uses it, we will get to the SLURM scripts probably when I start using Marvin for the high-chain polfed codes or if Luis gets me aachen access for the anderson_metastability codes..
 
 
 Since this is clearly an attempt to shape a confluence kinda stuff, I am gonna deal with them in seperate pages...

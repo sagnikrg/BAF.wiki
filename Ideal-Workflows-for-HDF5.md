@@ -12,4 +12,6 @@ Also, copying the whole raw-data of various batches locally and then running a s
 
 Here's what I am looking for ideally!
 
-**Flowchart**
+**A Flowchart:**
+
+![](./images/flowchart_baf_1.png)
