@@ -46,13 +46,14 @@ For the sake of time, starting with stuff that can be done with option 1. More s
 
 Within the BAF we already moved to having dedicated folders for different simulations, to minimise accidental interefering. This is implemented for the newer repos, but the older repos has to be upgraded to the standard; maybe I am gonna maintain this with repo-wise list of status.
 
-- anderson-metastability        ![](https://img.shields.io/badge/refoldering-implemented-brightgreen)
-- info-lattice-fisher-info      ![](https://img.shields.io/badge/refoldering-implemented-brightgreen)
-- opo                           ![](https://img.shields.io/badge/refoldering-incomplete-lightorange)
-- mbl_dtc                       ![](https://img.shields.io/badge/refoldering-to_start-lightyellow)
-- polfed                        ![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)
-- sff                           ![](https://img.shields.io/badge/refoldering-to_start-lightyellow)
-- half-chain-ee                 ![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)
+|-------------------------------|--------------------------------|
+| anderson-metastability        |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
+| info-lattice-fisher-info      |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
+| opo                           |![](https://img.shields.io/badge/refoldering-incomplete-orange)|
+| mbl_dtc                       |![](https://img.shields.io/badge/refoldering-to_start-lightyellow)|
+| polfed                        |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
+| sff                           |![](https://img.shields.io/badge/refoldering-to_start-lightyellow)|
+| half-chain-ee                 |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
 
 
 **.template/wiki:**
