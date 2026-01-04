@@ -35,7 +35,15 @@ We then only copy the final output to local_pc.
 
 The goal of this flow is both to minimise file movement, as well as automating as much of the generation process through reusable scripts. 
 
+## Bootstrap Reference:
+
+To understand wth is bootstrap and how to do it, you can check this  [easy-to-start page](https://dlab.berkeley.edu/news/beginner%E2%80%99s-guide-bootstrap).
+
+I learnt all this finally properly from one of my favorite collaborators @LuisColemna, who apperantly has a Many-Body oriented proper intro. If I manage to dig that up ever, I am gonna add it here!
+
+## Discussion and Status:
+
 For discussion and live status update u can check this git issue:
 
-
+ 
 
