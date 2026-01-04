@@ -20,14 +20,15 @@ Here's what I am looking for ideally!
 The main catches depicted here are the following:
 
 1. Instead of one big data file per run, we are splitting the output data files into 
-    -   _Raw (RawData like full eigenspectra), 
-    -   and <quantity>_bootstrap (one for each such quantity)
+    -   ![](https://img.shields.io/badge/File-__Raw-yellow) (RawData like full eigenspectra), 
+    -   and ![](https://img.shields.io/badge/Quantity-__bootstrap-brightgreen) (one for each such quantity)
 
     
-    1.1.  The plan is to directly move the _Raw files to fdi stroage.
-    1.2.  The _bootstrap files are both to be copied to fdi and to $BUDDY.
+    - 1.1.  The plan is to directly move the ![](https://img.shields.io/badge/File-__Raw-yellow) files to fdi stroage.
+    - 1.2.  The ![](https://img.shields.io/badge/File-__bootstrap-brightgreen) files are both to be copied to fdi and to $BUDDY.
 
-2.  Once the desired ammount of iterations has been achieved for a quantity, the plan is to run a seperate bootstrap code on the iterations, that produces both the avg and error bars and outputs Data_postprocessed or simply Data, per quantity.
+2.  Once the desired ammount of iterations has been achieved for a quantity, the plan is to run a seperate bootstrap code on the iterations, that produces both the avg and error bars and outputs 
+![](https://img.shields.io/badge/Data-__postprocessed-blue)  or simply Data, per quantity.
 
 We then only copy the final output to local_pc. 
 
@@ -35,3 +36,6 @@ We then only copy the final output to local_pc.
 The goal of this flow is both to minimise file movement, as well as automating as much of the generation process through reusable scripts. 
 
 For discussion and live status update u can check this git issue:
+
+
+
