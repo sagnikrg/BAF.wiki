@@ -12,6 +12,8 @@ Also, copying the whole raw-data of various batches locally and then running a s
 
 Here's what I am looking for ideally!
 
+## The 2026 Standard (or Standard26)
+
 **A Flowchart:**
 
 ![](./images/flowchart_baf_1.png)
@@ -43,8 +45,8 @@ I learnt all this finally properly from one of my favorite collaborators @LuisCo
 
 ## Discussion and Status:
 
-For current discussion and live status update u can check out this git issue/milestone:
+For current discussion and live status update u can check out this git milestone:
 
 [![Milestone progress](https://img.shields.io/github/milestones/progress/sagnikrg/BAF/1?label=Milestone%20progress)](https://github.com/sagnikrg/BAF/milestone/1)
 
- 
+[![](./images/standard26.png)](https://github.com/sagnikrg/BAF/milestone/1)
