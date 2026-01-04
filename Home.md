@@ -66,10 +66,10 @@ Within the BAF we already moved to having dedicated folders for different simula
 uuuu, I forgot, eventually since this is the first wiki to be standardised, ultimately I am also gonna use a scraped version of this to come up with the .template for wikis! 
 
 
-Some wishlists:
-- status badges (ofc)
-- a cool sidebar? (not sure what yet)
-- more functional footer? 
+**Some More Wiki Wishlists**
+- Status Badges (ofc) ![](https://img.shields.io/badge/implemented-brightgreen)
+- A cool Sidebar? (not sure what yet)
+- More functional Footer? 
 
 ## Other Updates
 
