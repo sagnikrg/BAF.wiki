@@ -49,4 +49,4 @@ For discussion and live status update u can check this git issue:
 
  
 
-[![Issue progress](https://img.shields.io/github/issues/detail/progress/sagnikrg/BAF/1?label=Issue%20progress)](https://github.com/sagnikrg/BAF/issues/1)
+[![Issue progress](https://img.shields.io/github/issues/progress/sagnikrg/BAF/1?label=Issue%20progress)](https://github.com/sagnikrg/BAF/issues/1)
