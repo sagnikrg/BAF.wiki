@@ -55,6 +55,7 @@ Within the BAF we already moved to having dedicated folders for different simula
 | polfed                        |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
 | sff                           |![](https://img.shields.io/badge/refoldering-to_start-lightyellow)|
 | half-chain-ee                 |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
+| flatiron                      |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
 
 
 **.template/wiki:**
