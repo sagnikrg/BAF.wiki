@@ -15,7 +15,6 @@ Here's what I am looking for ideally!
 ## The 2026 Standard (or Standard26)
 
 **A Flowchart:**
-
 ![](./images/flowchart_baf_1.png)
 
 
