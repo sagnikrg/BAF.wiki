@@ -5,10 +5,10 @@ Thankfully, most cluster in the world, (at least the ones I, or any body in acad
 
 Where your examples fit
 
-- HTCondor
+- HTCondor          ![](https://img.shields.io/badge/under_construction-yellow)
 → High-Throughput Workload Management System
 
-- Slurm
+- Slurm             ![](https://img.shields.io/badge/not_started-red)
 → Workload Manager + Resource Manager
 
 (Actually the choice of this already tells a lot as to what task a particular cluster is optimised towards... For eg. BAF is a HTC system where as Bender and Marvin are HPC.. (No idea wtf cologne use, or if they have a cluster))

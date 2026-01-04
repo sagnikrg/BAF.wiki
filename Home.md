@@ -67,9 +67,10 @@ uuuu, I forgot, eventually since this is the first wiki to be standardised, ulti
 
 
 **Some More Wiki Wishlists**
-- Status Badges (ofc) ![](https://img.shields.io/badge/implemented-brightgreen)
-- A cool Sidebar? (not sure what yet)
-- More functional Footer? 
+- Status Badges (_ofc!_) ![](https://img.shields.io/badge/implemented-brightgreen)
+- A cool Sidebar? (not sure what yet) ![](https://img.shields.io/badge/pending-red)
+- More functional Footer? ![](https://img.shields.io/badge/pending-red)
+- How to do proper subpages? ![](https://img.shields.io/badge/to_be_figured-yellow)
 
 ## Other Updates
 
