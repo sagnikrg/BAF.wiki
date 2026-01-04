@@ -1,6 +1,6 @@
-created and maintained by [sagnikrg](https://sagnikrg.github.io/)
+Created and maintained by [sagnikrg](https://sagnikrg.github.io/)
 
-(Badges are generated and maintained using [Shield.io](https://shields.io/badges))
+(Badges are generated and maintained using [Shields.io](https://shields.io/badges))
 
 
 [![UBonn-01](logos/UBonn-01.png)](https://www.pi.uni-bonn.de/en)
