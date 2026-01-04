@@ -20,12 +20,12 @@ Here's what I am looking for ideally!
 The main catches depicted here are the following:
 
 1. Instead of one big data file per run, we are splitting the output data files into 
-    -   ![](https://img.shields.io/badge/File-__Raw-yellow) (RawData like full eigenspectra), 
-    -   and ![](https://img.shields.io/badge/Quantity-__bootstrap-brightgreen) (one for each such quantity)
+    -   ![](https://img.shields.io/badge/File-__Raw-yellow) (RawData like full eigenspectra), and, 
+    -   ![](https://img.shields.io/badge/File__Quantity-__bootstrap-brightgreen) (one for each such quantity)
 
     
     - 1.1.  The plan is to directly move the ![](https://img.shields.io/badge/File-__Raw-yellow) files to fdi stroage.
-    - 1.2.  The ![](https://img.shields.io/badge/File-__bootstrap-brightgreen) files are both to be copied to fdi and to $BUDDY.
+    - 1.2.  The ![](https://img.shields.io/badge/File__Quantity-__bootstrap-brightgreen) files are both to be copied to fdi and to $BUDDY.
 
 2.  Once the desired ammount of iterations has been achieved for a quantity, the plan is to run a seperate bootstrap code on the iterations, that produces both the avg and error bars and outputs 
 ![](https://img.shields.io/badge/Data-__postprocessed-blue)  or simply Data, per quantity.
