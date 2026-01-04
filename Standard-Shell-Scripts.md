@@ -3,15 +3,13 @@ A lot of automation attempts (e.g. with shell scripts) w.r.t super-computing ofc
 
 Thankfully, most cluster in the world, (at least the ones I, or any body in acadamic physics are ever gonna use) uses one of the following two systems.
 
-Where your examples fit
-
 - HTCondor          ![](https://img.shields.io/badge/Script_Standerdisation-under_construction-yellow)
 
-→ High-Throughput Workload Management System
+        → High-Throughput Workload Management System
 
 - SLURM            ![](https://img.shields.io/badge/Script_Standerdisation-not_started-red)
 
-→ Workload Manager + Resource Manager
+        → Workload Manager + Resource Manager
 
 (Actually the choice of this already tells a lot as to what task a particular cluster is optimised towards... For eg. BAF is a HTC system where as Bender and Marvin are HPC.. (No idea wtf cologne use, or if they have a cluster))
 
