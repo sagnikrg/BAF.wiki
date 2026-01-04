@@ -45,8 +45,6 @@ I learnt all this finally properly from one of my favorite collaborators @LuisCo
 
 For discussion and live status update u can check this git issue:
 
-[![Milestone progress](https://img.shields.io/github/issues/progress-percent/sagnikrg/BAF/1?label=Issue%20progress)](https://github.com/sagnikrg/BAF/issues/1)
+[![Milestone progress](https://img.shields.io/github/milestones/progress/sagnikrg/BAF/1?label=Milestone%20progress)](https://github.com/sagnikrg/BAF/milestone/1)
 
  
-
-[![Issue progress](https://img.shields.io/github/issues/progress/sagnikrg/BAF/1?label=Issue%20progress)](https://github.com/sagnikrg/BAF/issues/1)
