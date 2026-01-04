@@ -54,11 +54,11 @@ Within the BAF we already moved to having dedicated folders for different simula
 | anderson-metastability        |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
 | info-lattice-fisher-info      |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
 | opo                           |![](https://img.shields.io/badge/refoldering-incomplete-orange)|
-| mbl_dtc                       |![](https://img.shields.io/badge/refoldering-to_start-lightyellow)|
-| polfed                        |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
-| sff                           |![](https://img.shields.io/badge/refoldering-to_start-lightyellow)|
-| half-chain-ee                 |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
-| flatiron                      |![](https://img.shields.io/badge/refoldering-code_not_imported-lightpink)|
+| mbl_dtc                       |![](https://img.shields.io/badge/refoldering-to_start-yellow)|
+| polfed                        |![](https://img.shields.io/badge/refoldering-code_not_imported-red)|
+| sff                           |![](https://img.shields.io/badge/refoldering-to_start-yellow)|
+| half-chain-ee                 |![](https://img.shields.io/badge/refoldering-code_not_imported-red)|
+| flatiron                      |![](https://img.shields.io/badge/refoldering-code_not_imported-red)|
 
 
 **.template/wiki:**
