@@ -15,3 +15,23 @@ Here's what I am looking for ideally!
 **A Flowchart:**
 
 ![](./images/flowchart_baf_1.png)
+
+
+The main catches depicted here are the following:
+
+1. Instead of one big data file per run, we are splitting the output data files into 
+    -   _Raw (RawData like full eigenspectra), 
+    -   and <quantity>_bootstrap (one for each such quantity)
+
+    
+    1.1.  The plan is to directly move the _Raw files to fdi stroage.
+    1.2.  The _bootstrap files are both to be copied to fdi and to $BUDDY.
+
+2.  Once the desired ammount of iterations has been achieved for a quantity, the plan is to run a seperate bootstrap code on the iterations, that produces both the avg and error bars and outputs Data_postprocessed or simply Data, per quantity.
+
+We then only copy the final output to local_pc. 
+
+
+The goal of this flow is both to minimise file movement, as well as automating as much of the generation process through reusable scripts. 
+
+For discussion and live status update u can check this git issue:
