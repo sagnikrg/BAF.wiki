@@ -12,7 +12,7 @@ Also, copying the whole raw-data of various batches locally and then running a s
 
 Here's what I am looking for ideally!
 
-## The 2026 Standard (or Standard26)
+## The 2026 Standard (or the Standard26!)
 
 **A Flowchart:**
 ![](./images/flowchart_baf_1.png)
