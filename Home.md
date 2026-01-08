@@ -51,13 +51,13 @@ Within the BAF we already moved to having dedicated folders for different simula
 
 | Repo                          | Status                         |   
 |:------------------------------|:-------------------------------|
-| anderson-metastability        |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
-| info-lattice-fisher-info      |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
+| anderson_metastability        |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
+| info_lattice_fisher_info      |![](https://img.shields.io/badge/refoldering-implemented-brightgreen)|
 | opo                           |![](https://img.shields.io/badge/refoldering-incomplete-orange)|
 | mbl_dtc                       |![](https://img.shields.io/badge/refoldering-to_start-yellow)|
 | polfed                        |![](https://img.shields.io/badge/refoldering-code_not_imported-red)|
 | sff                           |![](https://img.shields.io/badge/refoldering-to_start-yellow)|
-| half-chain-ee                 |![](https://img.shields.io/badge/refoldering-code_not_imported-red)|
+| half_chain_ee                 |![](https://img.shields.io/badge/refoldering-code_not_imported-red)|
 | flatiron                      |![](https://img.shields.io/badge/refoldering-code_not_imported-red)|
 
 
