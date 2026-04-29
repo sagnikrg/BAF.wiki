@@ -88,7 +88,9 @@ uuuu, I forgot, eventually since this is the first wiki to be standardised, ulti
 | OS                | 11.whatevertfmicrosoft.01                             | 24.04 LTS                                             | Debian 12 (?)                  |
 | juliaup           |                                                       |                                                       |                                |
 | **julia**         |                                                       |                                                       |                                |
+|       1.9.4:      |![](https://img.shields.io/badge/avl-green)            |                                                       |![](https://img.shields.io/badge/avl-green)|
+|       1.10.10:    |![](https://img.shields.io/badge/avl-green)            |                                                       |![](https://img.shields.io/badge/avl-green)|
 |       1.11.1:     |![](https://img.shields.io/badge/avl-green)            |![](https://img.shields.io/badge/avl-green)            |![](https://img.shields.io/badge/default-brightgreen)|
 |       1.11.7:     |![](https://img.shields.io/badge/default-brightgreen)  |![](https://img.shields.io/badge/default-brightgreen)  |![](https://img.shields.io/badge/avl-green)|
-|       1.12.6:     |                                                       |![](https://img.shields.io/badge/avl-green)            |                                |
+|       1.12.6:     |![](https://img.shields.io/badge/avl-green)            |![](https://img.shields.io/badge/avl-green)            |                                |
 
