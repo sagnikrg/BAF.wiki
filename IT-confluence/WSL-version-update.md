@@ -1,10 +1,46 @@
 
-Recomeded Update Path for LTS is version is as always:
+Recomeded Update Flow between LTS versions is, as always:
 
 * 1. Upgrade **22.04 → 24.04**
-* 2. **24.04 → 26.04** → only possible once 26.04 is officially released *and* upgrades are enabled
+* 2. **24.04 → 26.04** → etc
 
 ---
+
+#  Step 0 — Check current version:
+
+### 1. Most common (recommended)
+
+```bash
+lsb_release -a
+```
+
+This will show detailed info including:
+
+* Distributor ID
+* Description
+* Release (version number)
+* Codename
+
+### 2. Quick version only
+
+```bash
+lsb_release -d
+```
+
+### 3. Using system file
+
+```bash
+cat /etc/os-release
+```
+
+This is very reliable and works even if `lsb_release` isn’t installed.
+
+### 4. Kernel version (different but often useful)
+
+```bash
+uname -r
+```
+
 
 #  Step 1 — Prepare WSL (important)
 
