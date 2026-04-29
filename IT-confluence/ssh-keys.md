@@ -13,7 +13,7 @@ These commands generates pairs of private-public keys in ~/.ssh folder with name
 
 - Default folder locations:
      -    Linux: ~/.ssh
-     -    Windows:  C:\Users\ <username> \.ssh
+     -    Windows:  C:\Users\Username\.ssh
 
 
 These, (the public keys,) when passed onto servers such as github/gitlab, normally works smoothly.
