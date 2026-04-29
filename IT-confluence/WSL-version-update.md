@@ -42,7 +42,7 @@ uname -r
 ```
 
 
-#  Step 1 — Prepare WSL (important)
+# Step 1 — Prepare WSL (important)
 
 In WSL, some services don’t behave like a full Linux system, so do this first:
 
@@ -61,7 +61,7 @@ sudo apt install update-manager-core
 
 ---
 
-# 🔧 Step 2 — Ensure LTS upgrades are enabled
+# Step 2 — Ensure LTS upgrades are enabled
 
 Edit this file:
 
@@ -79,7 +79,7 @@ Save and exit.
 
 ---
 
-#  Step 3 — Upgrade 22.04 → 24.04
+# Step 3 — Upgrade 22.04 → 24.04
 
 Run:
 
@@ -111,7 +111,7 @@ sudo do-release-upgrade -d
 
 ---
 
-#  Step 4 — Future: 24.04 → 26.04
+# Step 4 — Future: 24.04 → 26.04
 
 Once Ubuntu 26.04 LTS is released **and upgrades are enabled**, you’ll just run again:
 
@@ -124,7 +124,7 @@ sudo do-release-upgrade
 
 ---
 
-#  Pro tip (WSL users)
+# Pro tip (WSL users)
 
 Sometimes it's actually cleaner to:
 
