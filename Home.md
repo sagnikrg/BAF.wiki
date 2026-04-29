@@ -75,3 +75,18 @@ uuuu, I forgot, eventually since this is the first wiki to be standardised, ulti
 ## Other Updates
 
 -   Eventually I am gonna get rid of all the gitlab wikis, if a complete automation is not possible.. 
+
+
+-------------------------
+
+## General Checklist for Softwares/Wishlist:
+
+
+| What ()/Where()               | Native Windows                 | WSL                            | BAF                            |    
+|:------------------------------|:-------------------------------|:-------------------------------|:-------------------------------|
+| WSL version                   | --.whatevertfmicrosoft.--      | 2.6.3.0                        | --                             |
+| OS                            | 11.whatevertfmicrosoft.01      | 24.04 LTS                      | Debian 12 (?)                  |
+| juliaup                       |                                |                                |                                |
+| **julia**                     |                                |                                |                                |
+|            1.11.1:            |                                |                                |                                |
+
