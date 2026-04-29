@@ -124,8 +124,50 @@ sudo do-release-upgrade
 
 ---
 
-# Pro tip (WSL users)
 
-Sometimes it's actually cleaner to:
+# Further Commands:
 
-* Install a fresh Ubuntu 24.04 from Microsoft Store
+
+To check your **WSL version** (both the overall WSL and each distro), run these in your Windows terminal (PowerShell or CMD):
+
+### 1. Check WSL version (global)
+
+```bash
+wsl --version
+```
+
+This shows the installed WSL version (WSL 1 or WSL 2 system + kernel info).
+
+---
+
+### 2. Check which version your distro is using
+
+```bash
+wsl -l -v
+```
+
+Example output:
+
+```
+  NAME      STATE           VERSION
+* Ubuntu    Running         2
+```
+
+Here, `VERSION` = **1 or 2** (this is what matters for performance/features).
+
+---
+
+### 3. Inside Ubuntu (just to confirm OS version)
+
+Since you said you're on 22.04:
+
+```bash
+lsb_release -a
+```
+
+or
+
+```bash
+cat /etc/os-release
+```
+
